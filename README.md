@@ -1,2 +1,2 @@
-### You made it this far
-One last thing is waiting for you: [❤](https://emezzr.github.io/for-you/question.html)
+### GoodJob Dumbass
+One last thing now, click on the heart: [❤](https://emezzr.github.io/for-you/question.html)
